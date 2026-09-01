@@ -1,0 +1,2 @@
+# Engineering-a-High-Efficiency-Unstructured-Syslog-Scraper-for-Active-Threat-Mitigations
+The objective of this engineering milestone was to build a hyper-lightweight, zero-dependency Python Log Parsing Sensor capable of streaming flat server logs row-by-row, filtering out background operational noise, tracking threat coordinates, and extracting malicious Indicators of Compromise (IOCs) with minimal CPU overhead.
